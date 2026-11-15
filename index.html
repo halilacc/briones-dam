@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f6f1e6" />
+  <title>Briones Dam: how an earthfill dam sways</title>
+  <meta name="description" content="A 3D map of California's 1,536 dams and the story of Briones Dam: section, foundation, CSMIP accelerometers, earthquakes and natural frequency (Ilgac et al. 2025)." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://briones-dam.vercel.app/" />
+  <meta property="og:title" content="Briones Dam: how an earthfill dam sways" />
+  <meta property="og:description" content="From California's 1,536 dams down to one: a 3D scroll story of Briones Dam and its natural frequency of about 1 Hz." />
+  <meta property="og:image" content="https://briones-dam.vercel.app/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="3D map of California's dams and faults, with Briones Dam highlighted near San Francisco Bay." />
+  <meta property="og:site_name" content="Briones Dam" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="tr_TR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="preload" href="/fonts/libron/Libron-Regular.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/libron/Libron-Bold.woff2" as="font" type="font/woff2" crossorigin />
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+  <a class="atla" href="#bolumler" data-t="atla">İçeriğe geç</a>
+
+  <canvas id="sahne" aria-hidden="true"></canvas>
+  <div class="yukleme" id="yukleme" role="status" aria-live="polite">
+    <span class="yukleme__iz" aria-hidden="true"><i></i></span>
+    <span class="yukleme__yazi" data-t="yukleniyor">Arazi yükleniyor</span>
+  </div>
+
+  <header class="ust">
+    <a class="ust__ad" href="#kaliforniya"><span class="ust__ad-1">Briones</span><span class="ust__ad-2" data-t="altbaslik">Bir toprak barajın titreşimi</span></a>
+    <p class="ust__bolum" id="ust-bolum" aria-live="polite"></p>
+    <div class="ust__araclar">
+      <button class="dugme dugme--kucuk anahtar" id="animasyon" type="button" role="switch" aria-checked="true" data-t="animasyon">Animasyonlar</button>
+      <button class="dugme dugme--kucuk" id="dil" type="button" lang="en" aria-label="Switch to English">EN</button>
+    </div>
+    <span class="ust__ilerleme" aria-hidden="true"><i id="ilerleme"></i></span>
+  </header>
+
+  <nav class="cetvel" id="cetvel" aria-label="Bölümler"></nav>
+
+  <main id="bolumler"></main>
+
+  <!-- 1 Hz okuması: dalga boyu ekranda tam 1 saniyede geçer -->
+  <div class="salinim" id="salinim" hidden>
+    <svg viewBox="0 0 400 40" aria-hidden="true" preserveAspectRatio="none"><path d="M0 20 Q25 -10 50 20 T100 20 T150 20 T200 20 T250 20 T300 20 T350 20 T400 20" /></svg>
+    <p class="salinim__yazi" id="salinim-yazi"></p>
+    <p class="salinim__not" id="salinim-not"></p>
+  </div>
+
+  <div class="ipucu" id="ipucu" role="tooltip" hidden></div>
+  <aside class="panel" id="panel" aria-live="polite" hidden></aside>
+
+  <div class="gezinti" id="gezinti" hidden>
+    <div class="gezinti__katman" id="gezinti-katman"></div>
+    <p class="gezinti__ipucu"><span class="ipucu-fare" data-t="gez.ipucuFare"></span><span class="ipucu-dokunma" data-t="gez.ipucuDokunma"></span></p>
+    <div class="gezinti__dugmeler">
+      <button class="dugme gezinti__adim" type="button" data-gez="uzak" data-ta="gez.uzak">−</button>
+      <button class="dugme gezinti__adim" type="button" data-gez="yakin" data-ta="gez.yakin">+</button>
+      <button class="dugme" type="button" data-gez="sifirla" data-t="gez.sifirla">Sıfırla</button>
+      <button class="dugme dugme--ana" type="button" data-gez="kapat" data-t="gez.kapat">Anlatıya dön</button>
+    </div>
+  </div>
+
+  <dialog class="sekil-kutu" id="sekil-kutu">
+    <figure>
+      <img alt="" />
+      <figcaption></figcaption>
+    </figure>
+    <form method="dialog"><button class="dugme" type="submit" data-t="kapat">Kapat</button></form>
+  </dialog>
+
+  <noscript><p class="noscript">Bu site JavaScript ve WebGL gerektirir. / This site requires JavaScript and WebGL.</p></noscript>
+</body>
+</html>

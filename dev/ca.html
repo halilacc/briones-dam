@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kaliforniya dünyası (test)</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #ddd; }
+    #ui { font: 13px/1.4 ui-monospace, monospace; }
+    #stage { position: fixed; inset: 0; }
+    #stage.mobile { inset: auto; left: 50%; top: 50%; width: 390px; height: 844px; transform: translate(-50%, -50%); outline: 1px solid #999; }
+    canvas { display: block; width: 100%; height: 100%; }
+    #card { position: absolute; pointer-events: none; background: rgba(255,255,255,0.35); outline: 1px dashed #888; }
+    #stage:not(.mobile) #card { left: 0; top: 0; bottom: 0; width: 27rem; }
+    #stage.mobile #card { left: 0; right: 0; bottom: 0; height: 48%; }
+    #ui { position: fixed; right: 8px; top: 8px; z-index: 2; background: rgba(255,255,255,0.92); padding: 8px; width: 290px; }
+    #ui label { display: block; }
+    #ui input[type=range] { width: 100%; }
+    #out { white-space: pre-wrap; max-height: 40vh; overflow: auto; }
+  </style>
+</head>
+<body>
+  <div id="stage"><canvas id="c"></canvas><div id="card"></div></div>
+  <div id="ui">
+    <label>p <span id="pv">0</span><input id="p" type="range" min="0" max="1" step="0.001" value="0" /></label>
+    <label><input id="mobile" type="checkbox" /> mobil (390×844)</label>
+    <label><input id="reduced" type="checkbox" /> sakin (reduced)</label>
+    <label><input id="en" type="checkbox" /> EN</label>
+    <label><input id="l-barajlar" type="checkbox" checked /> barajlar</label>
+    <label><input id="l-cesmd" type="checkbox" checked /> cesmd</label>
+    <label><input id="l-faylar" type="checkbox" checked /> faylar</label>
+    <div id="stats"></div>
+    <div id="out"></div>
+  </div>
+  <script type="module" src="./ca.js"></script>
+</body>
+</html>

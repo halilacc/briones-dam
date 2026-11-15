@@ -1,0 +1,240 @@
+{
+ "kret_osm": {
+  "kaynak": "OpenStreetMap way 663024587 (ODbL), NID CA00172 etiketli; çizgi kretten uzun olabilir",
+  "c": [
+   [
+    -122.2061417,
+    37.9115579
+   ],
+   [
+    -122.2062969,
+    37.911727
+   ],
+   [
+    -122.20655,
+    37.911971
+   ],
+   [
+    -122.2069902,
+    37.9123155
+   ],
+   [
+    -122.2080633,
+    37.913112
+   ],
+   [
+    -122.2084962,
+    37.9133837
+   ],
+   [
+    -122.2089138,
+    37.9136451
+   ],
+   [
+    -122.2092609,
+    37.9138123
+   ],
+   [
+    -122.20982,
+    37.9141007
+   ],
+   [
+    -122.2100929,
+    37.9142282
+   ],
+   [
+    -122.2107606,
+    37.9144833
+   ],
+   [
+    -122.2118629,
+    37.9148763
+   ],
+   [
+    -122.2120378,
+    37.9149327
+   ],
+   [
+    -122.2121914,
+    37.9150289
+   ],
+   [
+    -122.2123239,
+    37.9151313
+   ],
+   [
+    -122.212422,
+    37.915261
+   ],
+   [
+    -122.2125014,
+    37.9153926
+   ],
+   [
+    -122.2125888,
+    37.9155974
+   ],
+   [
+    -122.2126392,
+    37.9158149
+   ],
+   [
+    -122.2126577,
+    37.916143
+   ]
+  ]
+ },
+ "sensorler": {
+  "kaynak": "Ilgac vd. 2025, Şekil 1 ve metin. Loc1 koordinatı Şekil 1 başlığından. Loc2 ve Loc3 için makalede koordinat yok: Şekil 6'da USC4 ve USC3 ile aynı yerde çizildikleri için o noktaların koordinatı kullanıldı (yaklaşık). Şekil 6'da Loc2/Loc3 etiketleri yer değiştirmiş; Şekil 1, metin ve CESMD yerleşimi Loc2 = kret ortası.",
+  "noktalar": [
+   {
+    "id": "loc1",
+    "ad": "Loc 1 · sol yaslanma",
+    "kanallar": [
+     1,
+     2,
+     3
+    ],
+    "lat": 37.9107967,
+    "lon": -122.2054301,
+    "yonler": {
+     "1": "yatay, 360° (2014 öncesi 31°)",
+     "2": "düşey",
+     "3": "yatay, 90° (2014 öncesi 121°)"
+    },
+    "yonler_en": {
+     "1": "horizontal, 360° (31° before 2014)",
+     "2": "vertical",
+     "3": "horizontal, 90° (121° before 2014)"
+    },
+    "azimut": {
+     "1": 360,
+     "3": 90
+    },
+    "yon_notu": "Yönler CESMD kayıt başlıklarından (2014 sonrası). Şekil 1 kanal 1 ve 3 oklarını ters çiziyor.",
+    "yon_notu_en": "Orientations from the CESMD record headers (after 2014). Fig. 1 draws the arrows of channels 1 and 3 the other way round.",
+    "yaklasik": false
+   },
+   {
+    "id": "loc2",
+    "ad": "Loc 2 · kret ortası",
+    "kanallar": [
+     4,
+     5,
+     6
+    ],
+    "lat": 37.913282,
+    "lon": -122.208735,
+    "yonler": {
+     "4": "yatay, 218° (enine, akış yönü)",
+     "5": "düşey",
+     "6": "yatay, kret boyunca"
+    },
+    "yonler_en": {
+     "4": "horizontal, 218° (transverse, upstream–downstream)",
+     "5": "vertical",
+     "6": "horizontal, along the crest"
+    },
+    "azimut": {
+     "4": 218,
+     "6": 308
+    },
+    "yaklasik": true
+   },
+   {
+    "id": "loc3",
+    "ad": "Loc 3 · sol kret",
+    "kanallar": [
+     7,
+     8,
+     9
+    ],
+    "lat": 37.911997,
+    "lon": -122.206993,
+    "yonler": {
+     "7": "yatay, 228° (enine)",
+     "8": "düşey",
+     "9": "yatay, kret boyunca"
+    },
+    "yonler_en": {
+     "7": "horizontal, 228° (transverse)",
+     "8": "vertical",
+     "9": "horizontal, along the crest"
+    },
+    "azimut": {
+     "7": 228,
+     "9": 318
+    },
+    "yaklasik": true
+   }
+  ]
+ },
+ "sondajlar": {
+  "kaynak": "Ilgac vd. 2025, metin (2015, OYO suspension logging)",
+  "noktalar": [
+   {
+    "id": "DH-1",
+    "lat": 37.91106,
+    "lon": -122.20387
+   },
+   {
+    "id": "DH-2",
+    "lat": 37.91085,
+    "lon": -122.20474
+   }
+  ]
+ },
+ "mikrotremor": {
+  "kaynak": "Ilgac vd. 2025, Tablo 3 (2 Haziran 2024)",
+  "noktalar": [
+   {
+    "id": "USC1",
+    "kot_m": 196.6,
+    "lat": 37.91061,
+    "lon": -122.205323
+   },
+   {
+    "id": "USC2",
+    "kot_m": 194.5,
+    "lat": 37.911188,
+    "lon": -122.205865
+   },
+   {
+    "id": "USC3",
+    "kot_m": 186.5,
+    "lat": 37.911997,
+    "lon": -122.206993
+   },
+   {
+    "id": "USC4",
+    "kot_m": 191.6,
+    "lat": 37.913282,
+    "lon": -122.208735
+   },
+   {
+    "id": "USC5",
+    "kot_m": 192.6,
+    "lat": 37.914198,
+    "lon": -122.210447
+   },
+   {
+    "id": "USC6",
+    "kot_m": 132.1,
+    "lat": 37.911954,
+    "lon": -122.210576
+   },
+   {
+    "id": "USC7",
+    "kot_m": 106.4,
+    "lat": 37.91083,
+    "lon": -122.211208
+   }
+  ]
+ },
+ "cesmd_istasyon": {
+  "lat": 37.9135,
+  "lon": -122.2092,
+  "kot_m": 189,
+  "kaynak": "CESMD CE58183 (makalede de aynı koordinat)"
+ }
+}

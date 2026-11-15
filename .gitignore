@@ -1,0 +1,7 @@
+node_modules
+dist
+.vercel
+.env*
+brag-output
+# makalenin tam metni: yalnız yerelde
+tools/makale.txt

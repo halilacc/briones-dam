@@ -1,0 +1,110 @@
+/* Hallmark · route: custom (bespoke) · structure: "saha defteri" — tam ekran 3D arazi, üstünde ölçüm defteri kartları, sağ kenarda bölüm cetveli
+ * vibe: "ağustos tepeleri, rezervuar mavisi, sismogram mürekkebi, USGS pafta kâğıdı"
+ * paper: oklch(96% 0.016 88) · accent: oklch(47% 0.085 222) rezervuar · signal: oklch(56% 0.175 33) fay/deprem (yalnız veri)
+ * display + body: Libron (kullanıcının seçimi, 2026-10-18; OFL, public/fonts/libron/) — başlık Bold, metin Regular,
+ *   altyazı ve kaynak satırı İtalik, etiketler gerçek küçük büyük harf (c2sc) · data: IBM Plex Mono
+ * axes: light / book-serif / cool
+ * nav: N3 side-rail (bölüm cetveli) · footer: Ft5 Statement (kaynakça bölümü)
+ */
+
+/* Libron v0.31 (Nico Verbruggen, OFL; ayrılmış ad: dosyalar değiştirilmeden, alt kümeye bölünmeden kullanılır) */
+@font-face { font-family: 'Libron'; src: url('/fonts/libron/Libron-Regular.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Libron'; src: url('/fonts/libron/Libron-Italic.woff2') format('woff2'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Libron'; src: url('/fonts/libron/Libron-Bold.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Libron'; src: url('/fonts/libron/Libron-BoldItalic.woff2') format('woff2'); font-weight: 700; font-style: italic; font-display: swap; }
+
+:root {
+  /* ── Kâğıt ve mürekkep (pafta kâğıdı, kuru ot sıcaklığında) ── */
+  --color-paper: oklch(96% 0.016 88);
+  --color-paper-2: oklch(92.5% 0.022 86);
+  --color-paper-3: oklch(88% 0.028 84);
+  --color-paper-veil: oklch(96% 0.016 88 / 0.86);
+  --color-paper-clear: oklch(96% 0.016 88 / 0);
+  --color-paper-card: oklch(96% 0.016 88 / 0.95);  /* kart ve üst çubuk: arazi üstünde okunur, blur gerekmez */
+  --color-ink: oklch(24% 0.022 250);
+  --color-ink-2: oklch(36% 0.02 250);
+  --color-muted: oklch(50% 0.018 245);
+  --color-rule: oklch(80% 0.022 80);
+  --color-rule-2: oklch(86% 0.02 82);
+
+  /* ── İşaret renkleri ── */
+  --color-accent: oklch(47% 0.085 222);          /* rezervuar mavisi: bağlantı, seçili, Briones */
+  --color-accent-2: oklch(58% 0.08 220);
+  --color-accent-dim: oklch(47% 0.085 222 / 0.14);
+  --color-accent-ink: oklch(97% 0.01 220);
+  --color-focus: oklch(52% 0.15 250);
+  --color-signal: oklch(56% 0.175 33);           /* fay ve deprem: yalnız veri işareti */
+  --color-signal-dim: oklch(56% 0.175 33 / 0.22);
+  --color-gold: oklch(79% 0.105 82);              /* kuru ot */
+  --color-gold-deep: oklch(66% 0.11 72);
+  --color-oak: oklch(46% 0.07 135);               /* meşe lekeleri */
+
+  /* ── 3D dünya (src/palette.js okur) ── */
+  --color-world-sky: oklch(95% 0.018 88);
+  --color-world-haze: oklch(93% 0.02 86);
+  --color-world-sea: oklch(86% 0.025 225);
+  --color-world-land: oklch(90% 0.035 85);
+  --color-world-land-high: oklch(70% 0.03 70);
+  --color-world-contour: oklch(55% 0.05 65);
+  --color-world-water: oklch(45% 0.07 222);
+  --color-world-water-deep: oklch(36% 0.075 238);   /* Briones rezervuarı: koyu dalga lekeleri */
+  --color-world-water-light: oklch(60% 0.085 200);  /* Briones rezervuarı: açık camgöbeği dalga çizgileri */
+  --color-zone-1: oklch(68% 0.09 15);             /* Zon I: Şekil 2'deki pembe */
+  --color-zone-2: oklch(80% 0.075 82);            /* Zon II: kum sarısı */
+  --color-zone-3: oklch(55% 0.045 55);            /* Zon III: kahve */
+  --color-zone-filter: oklch(82% 0.06 215);       /* filtre: açık mavi */
+  --color-rock: oklch(70% 0.025 140);             /* Orinda formasyonu: yeşilimsi gri */
+  --color-sensor: oklch(42% 0.14 25);             /* CSMIP ivmeölçer: Şekil 1'deki koyu kırmızı */
+  --color-usc: oklch(65% 0.19 42);                /* mikrotremor noktası: Şekil 6'daki turuncu */
+  --color-boring: oklch(62% 0.14 150);            /* sondaj: Şekil 1'deki yeşil */
+  --color-key-light: oklch(97% 0.03 85);
+
+  /* ── Yazı ── */
+  --font-display: 'Libron', Georgia, serif;
+  --font-body: 'Libron', Georgia, serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'Cascadia Mono', monospace;
+  --tracking-sc: 0.075em;   /* küçük büyük harf aralığı */
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: clamp(1.75rem, 1.4rem + 1.6vw, 2.5rem);
+  --text-display: clamp(2.5rem, 1.6rem + 4.4vw, 5.25rem);
+  --text-hero: clamp(2.1rem, 1.6rem + 1.3vw, 3.1rem);   /* kart içi h1: 27rem karta sığar */
+  --leading-tight: 1.06;
+  --leading-body: 1.55;
+
+  /* ── Boşluk (4 pt) ── */
+  --space-3xs: 0.25rem;
+  --space-2xs: 0.5rem;
+  --space-xs: 0.75rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2rem;
+  --space-xl: 3rem;
+  --space-2xl: 4.5rem;
+  --space-3xl: 7rem;
+  --gutter: clamp(1rem, 0.6rem + 1.8vw, 2rem);
+
+  /* ── Çizgi, köşe, gölge ── */
+  --rule-hair: 1px;
+  --rule-strong: 2px;
+  --radius-sm: 3px;
+  --radius-md: 6px;
+  --shadow-card: 0 1px 0 oklch(24% 0.022 250 / 0.06), 0 10px 30px -12px oklch(24% 0.022 250 / 0.22);
+
+  /* ── Hareket ── */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in: cubic-bezier(0.55, 0, 1, 0.45);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 140ms;
+  --dur-base: 260ms;
+  --dur-slow: 620ms;
+
+  /* ── Yerleşim ── */
+  --card-w: 27rem;
+  --rail-w: 2rem;
+  --bar-h: 3.25rem;
+}

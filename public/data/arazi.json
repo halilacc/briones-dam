@@ -1,0 +1,64 @@
+{
+ "ca": {
+  "dosya": "data/dem_ca.bin",
+  "w": 1024,
+  "h": 928,
+  "kutu": [
+   -124.6,
+   32.4,
+   -113.9,
+   42.1
+  ],
+  "olcek": 1.0,
+  "nodata": -32768,
+  "min": -84.9,
+  "max": 4005.4,
+  "not": "Satır 0 = kuzey kenarı, sütun 0 = batı kenarı; yükseklik_m = değer × olcek"
+ },
+ "bolge": {
+  "dosya": "data/dem_bolge.bin",
+  "w": 512,
+  "h": 512,
+  "kutu": [
+   -122.65,
+   37.55,
+   -121.75,
+   38.3
+  ],
+  "olcek": 0.25,
+  "nodata": -32768,
+  "min": -64.5,
+  "max": 1139.2,
+  "not": "Satır 0 = kuzey kenarı, sütun 0 = batı kenarı; yükseklik_m = değer × olcek"
+ },
+ "briones": {
+  "dosya": "data/dem_briones.bin",
+  "w": 1024,
+  "h": 1024,
+  "kutu": [
+   -122.2255,
+   37.899,
+   -122.1915,
+   37.926
+  ],
+  "olcek": 0.05,
+  "nodata": -32768,
+  "min": 90.6,
+  "max": 316.0,
+  "not": "Satır 0 = kuzey kenarı, sütun 0 = batı kenarı; yükseklik_m = değer × olcek",
+  "su_kotu_m": 174.5,
+  "su_notu": "Lidar tarihindeki rezervuar yüzeyi (3DEP). Makalede normal en yüksek su seviyesi 176 m (Şekil 2a), kret 180 m."
+ },
+ "goruntu_briones": {
+  "dosya": "data/goruntu_briones.jpg",
+  "w": 2048,
+  "h": 2048,
+  "kutu": [
+   -122.2255,
+   37.899,
+   -122.1915,
+   37.926
+  ]
+ },
+ "kaynak": "USGS 3DEP (yükseklik) ve USGS National Map ImageryOnly (görüntü), kamu malı. Izgaralar EPSG:4326, enlem/boylamda doğrusal."
+}

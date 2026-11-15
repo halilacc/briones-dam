@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Briones dünyası · test</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: var(--color-paper); font: 12px var(--font-mono); color: var(--color-ink); }
+    #kap { position: fixed; left: 0; top: 0; width: 100vw; height: 100vh; overflow: hidden; outline: 1px solid var(--color-rule); }
+    #kap.mobil { width: 390px; height: 844px; }
+    canvas { display: block; width: 100%; height: 100%; }
+    #kart { position: absolute; pointer-events: none; background: var(--color-paper-veil); border: 1px dashed var(--color-rule); }
+    #panel { position: fixed; right: 8px; top: 8px; width: 300px; background: var(--color-paper-veil); padding: 8px; border: 1px solid var(--color-rule); z-index: 2; }
+    #panel input[type=range] { width: 100%; }
+    #panel button { font: inherit; margin: 2px 2px 0 0; }
+    #cikti { white-space: pre-wrap; margin-top: 6px; max-height: 40vh; overflow: auto; }
+  </style>
+</head>
+<body>
+  <div id="kap"><canvas id="c"></canvas><div id="kart"></div></div>
+  <div id="panel">
+    <div>p <span id="pv"></span></div>
+    <input id="p" type="range" min="0.8" max="8.99" step="0.001" value="1" />
+    <div id="bolum"></div>
+    <label><input id="mob" type="checkbox" /> mobil 390×844</label>
+    <label><input id="red" type="checkbox" /> sakin</label>
+    <label><input id="en" type="checkbox" /> EN</label>
+    <label><input id="kartg" type="checkbox" checked /> kart</label>
+    <div id="cikti"></div>
+  </div>
+  <script type="module" src="./briones.js"></script>
+</body>
+</html>
