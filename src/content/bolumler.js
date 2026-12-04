@@ -424,6 +424,7 @@ export const bolumler = {
         'Briones bölümlerindeki sayılar Ilgac vd. (2025) makalesinden; harita DSOD, NID, CESMD ve GEM verisinden. Şekiller değiştirilmeden, numarası ve atfıyla kullanıldı.',
         'Sınırlar: 3D kesit ve zonlar Şekil 2a esas alınarak çizildi, yaklaşık. Salınım temsilî, simülasyon değil. Gövdede kayma dalgası hızı ölçümü yok. CESMD’nin yapı PGA değeri bazı kayıtlarda düşey bileşen.',
         'Bu site bağımsız bir tez yan çalışmasıdır. Makalenin yazarları ya da EBMUD tarafından hazırlanmadı, onaylanmadı.',
+        'Tasarım ve geliştirme: <strong>Halil Reis Acır</strong>, Yıldız Teknik Üniversitesi. <a href="https://github.com/halilacc" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/halil-reis-acir/" target="_blank" rel="noopener">LinkedIn</a>',
       ],
       olcumler: [
         { etiket: 'Makale şekilleri', deger: 'CC BY-NC-ND 4.0', kaynak: 'Ilgac vd. 2025' },
@@ -440,6 +441,7 @@ export const bolumler = {
         'Numbers in the Briones chapters come from Ilgac et al. (2025); the map uses DSOD, NID, CESMD and GEM data. Paper figures appear unchanged, with number and attribution.',
         'Limits: the 3D section and zones are drawn from Fig. 2a and are approximate. The oscillation is illustrative, not a simulation. The embankment has no shear wave velocity measurements. The CESMD structure PGA is vertical in some records.',
         'This site is an independent thesis side project. It was not prepared or endorsed by the authors of the paper or by EBMUD.',
+        'Design and development: <strong>Halil Reis Acır</strong>, Yıldız Technical University. <a href="https://github.com/halilacc" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/halil-reis-acir/" target="_blank" rel="noopener">LinkedIn</a>',
       ],
       olcumler: [
         { etiket: 'Paper figures', deger: 'CC BY-NC-ND 4.0', kaynak: 'Ilgac et al. 2025' },
