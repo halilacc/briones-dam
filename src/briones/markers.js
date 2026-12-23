@@ -285,7 +285,7 @@ export function createQuakes({ depremler, faylar, region, proj, palette, labels,
     l.position.set(700, -km * 1000, 0);
     ruler.add(l);
   }
-  const rl = labels.label({ tr: 'Briones\nderinlik 1:1 (abartısız)', en: 'Briones\ndepth 1:1 (no exaggeration)' }, { px: 12, weight: 500, anchor: [0.5, 1] });
+  const rl = labels.label({ tr: 'Briones\nderinlik 1:1', en: 'Briones\ndepth 1:1' }, { px: 12, weight: 500, anchor: [0.5, 1] });
   rl.position.set(0, -21500, 0);
   ruler.add(rl);
   const rg = new LineSegmentsGeometry();
